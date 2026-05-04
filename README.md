@@ -137,6 +137,3 @@ File `.exe` sẽ nằm trong thư mục `dist/QLSV_DangKyHocPhan/`.
 
 ---
 
-## Nhóm phát triển
-
-Đề tài: **Hệ Quản trị Cơ sở Dữ liệu** — Demo Concurrency Anomalies với PyQt5 + SQL Server.
